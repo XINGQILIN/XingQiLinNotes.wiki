@@ -21,10 +21,15 @@ Result ( code、msg.data)
 
 
 
-@Component      声明bean的基础注解         不属于以下三类时，用此注解
+1.@Component      声明bean的基础注解         不属于以下三类时，用此注解
 @Controller     @Component的衍生注解      标注在控制器类上
 @Service        @Component的衍生注解      标注在业务类上
 @Repository     @Component的衍生注解      标注在数据访问类上（由于与mybatis整合，用的少）
 
 声明bean的时候，可以通过value属性指定bean的名字，如果没有指定，默认为类名首字母小写。 
 使用以上四个注解都可以声明bean,但是在springboot集成网络开发中,声明控制器bean只能用@ controller。
+
+2. 
+@Resource与@Autowired区别：
+@Autowired是spring框架提供的注解而@Resource是JDK提供的注解。
+@Autowired默认是按照类型注入,而@Resource默认是按照名称注入。
